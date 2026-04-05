@@ -34,7 +34,7 @@ Instead of giving direct answers, the chatbot guides users through logic, explan
 
 ## Live Demo
 
-(You will add your GitHub Pages link here after hosting)
+https://beniel-j.github.io/-Chatbot-/
 
 ## Future Improvements
 
