@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Coding Mentor</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #1e3a8a, #020617);
+    color: #e2e8f0;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* subtle glow */
+body::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: #3b82f6;
+    filter: blur(150px);
+    top: -100px;
+    left: -100px;
+    opacity: 0.3;
+}
+
+/* container */
+.container {
+    text-align: center;
+    padding: 100px 20px 50px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* heading */
+h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #60a5fa, #38bdf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: fadeIn 1s ease;
+}
+
+/* subtitle */
+p {
+    font-size: 1.2rem;
+    color: #94a3b8;
+    margin-bottom: 35px;
+    line-height: 1.6;
+    animation: fadeIn 1.5s ease;
+}
+
+/* button */
+.btn {
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(59,130,246,0.4);
+}
+
+/* features */
+.features {
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+/* cards */
+.card {
+    padding: 25px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: #3b82f6;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #60a5fa;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #cbd5f5;
+}
+
+/* footer */
+footer {
+    margin-top: 80px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+/* animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>AI Coding Mentor</h1>
+    <p>
+        Learn programming the right way — understand concepts, build logic,
+        and solve problems with guided assistance.
+    </p>
+
+    <button class="btn" onclick="scrollToChat()">Start Learning</button>
+
+    <div class="features">
+        <div class="card">
+            <h3>Learn Concepts</h3>
+            <p>Clear explanations designed for real understanding.</p>
+        </div>
+
+        <div class="card">
+            <h3>Think Logically</h3>
+            <p>Develop strong problem-solving skills step by step.</p>
+        </div>
+
+        <div class="card">
+            <h3>Guided Coding</h3>
+            <p>Get hints and guidance instead of direct answers.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    AI Coding Mentor — Intelligent Learning Assistant
+</footer>
+
+<script>
+window.chtlConfig = { chatbotId: "5288835613" }
+</script>
+<script async data-id="5288835613" id="chtl-script"
+type="text/javascript"
+src="https://chatling.ai/js/embed.js"></script>
+
+<script>
+function scrollToChat() {
+    window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
